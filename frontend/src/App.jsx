@@ -11,6 +11,7 @@ import DetailProperty from "./pages/LandingPage/DetailProperty";
 import UserListPage from "./pages/LandingPage/UserlistPage";
 import ProfilePage from "./pages/LandingPage/ProfilePage";
 import InvoicePage from "./pages/LandingPage/InvoicePage";
+import AddProperty from "./pages/LandingPage/AddProperty";
 import { AuthProvider } from "./context/AuthContext";
 import ProtectedRoute from "./components/ProtectedRoute";
 import PropertyListPage from "./pages/LandingPage/PropertyListPage";
@@ -23,12 +24,13 @@ function App() {
     <AuthProvider>
       {!noNavbarRoutes.includes(location.pathname) && <NavbarComponent />}
       <Routes>
+        <Route path="/AddProperty" element={<AddProperty />} />
         <Route path="/login" element={<LoginPage />} />
         <Route path="/register" element={<RegisterPage />} />
         <Route path="/profile" element={<ProfilePage />} />
         <Route path="/" element={<HomePage />} />
         <Route path="/property" element={<PropertyPage />} />
-        <Route path="/detail" element={<DetailProperty />} />
+        <Route path="/detail/:id" element={<DetailProperty />} />
         <Route path="/testimonial" element={<TestimonialPage />} />
         <Route path="/faq" element={<FaqPage />} />
         <Route path="/buyers" element={<InvoicePage />} />
@@ -43,7 +45,7 @@ function App() {
           <Route path="/owners" element={<UserListPage />} />
         </Route>
       </Routes>
-      <FooterComponent />
+      {!noNavbarRoutes.includes(location.pathname) && <FooterComponent/>}
     </AuthProvider>
   );
 }

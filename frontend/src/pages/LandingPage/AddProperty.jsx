@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Card, Container, Row, Col } from "react-bootstrap";
 import { useNavigate } from "react-router-dom";
-import axios from "axios"; // Import axios for making HTTP requests
+import axios from "axios"; 
 
 import { toast, ToastContainer } from 'react-toastify';
 

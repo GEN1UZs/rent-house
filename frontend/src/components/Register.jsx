@@ -1,6 +1,12 @@
 import React, { useState } from "react";
 import { Form, Button, Alert } from "react-bootstrap";
 import "bootstrap/dist/css/bootstrap.min.css";
+import { AuthContext } from "../context/AuthContext";
+
+const handleLoginRedirect = (e) => {
+  e.preventDefault();
+  navigate("/Login");
+};
 
 const Register = ({ handleSubmit, handleChange, formData, message }) => {
   return (
@@ -78,6 +84,11 @@ const Register = ({ handleSubmit, handleChange, formData, message }) => {
         <Button variant="primary" type="submit" className="w-100 mt-4">
           Register
         </Button>
+        <Form onSubmit={handleLoginRedirect} className="mt-3">
+        <Button variant="link" type="submit" className="w-100">
+          Anda Sudah Punya Akun? Login
+        </Button>
+      </Form>
       </Form>
       <style jsx="true">{`
         :root {

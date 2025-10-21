@@ -1,8 +1,7 @@
 const { Sequelize, DataTypes } = require('sequelize');
-const sequelize = new Sequelize('MR3KGTTjGHtrpA8I', 'eANIsB45Cj2atuuc', 'wXPTz5aSIlSxOYCI', {
-    host: 'educalab.id',
-    dialect: 'mysql',
-    port: 3307
+const sequelize = new Sequelize('renthouse', 'root', '', {
+    host: 'localhost',
+    dialect: 'mysql'
 });
 
 const Product = sequelize.define('Product', {

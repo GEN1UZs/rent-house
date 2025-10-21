@@ -1,0 +1,21 @@
+@media (max-width: 767px) {
+  .property-container {
+    flex-direction: column;
+  }
+
+  .property-container .image-section {
+    order: 1;
+  }
+
+  .property-container .detail-section {
+    order: 2;
+    margin-top: 20px;
+  }
+}
+
+.thumbnail-fixed-size {
+  width: 165px;  /* Sesuaikan ukuran sesuai kebutuhan */
+  height: 150px; /* Sesuaikan ukuran sesuai kebutuhan */
+  object-fit: cover; /* Memastikan gambar sesuai dalam batas tanpa distorsi */
+  margin-right: 0; /* Mengatur margin kanan menjadi 0 */
+}
